@@ -1,0 +1,48 @@
+﻿@page "/login"
+@using global::Client.Shared
+@inject InMemoryUserAuth AuthService
+@inject NavigationManager Nav
+
+<div class="home-page d-flex justify-content-center align-items-center">
+    <div class="overlay"></div>
+
+    <div class="card p-4 bg-light bg-opacity-75 text-dark" style="min-width: 350px;">
+        <h2 class="text-center mb-4">Login</h2>
+
+        <div class="mb-3">
+            <label>Email</label>
+            <input class="form-control" @bind="Email" />
+        </div>
+
+        <div class="mb-3">
+            <label>Password</label>
+            <input type="password" class="form-control" @bind="Password" />
+        </div>
+
+        <button class="btn btn-primary w-100" @onclick="HandleLogin">Login</button>
+        @if (!string.IsNullOrEmpty(Error))
+        {
+            <div class="text-danger mt-2">@Error</div>
+        }
+    </div>
+</div>
+
+@code {
+    private string Email = string.Empty;
+    private string Password = string.Empty;
+    private string Error = string.Empty;
+
+    private async Task HandleLogin()
+    {
+        var success = await AuthService.LoginAsync(Email, Password);
+        if (success != null)
+        {
+            Nav.NavigateTo("/mycourses");
+        }
+        else
+        {
+            Error = "Invalid email or password!";
+        }
+    }
+}
+}

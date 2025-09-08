@@ -1,0 +1,131 @@
+﻿@page "/mycourses"
+
+@using global::Client.Shared
+@inject NavigationManager Nav
+
+
+@code {
+    private List<CourseDto> courses = new();
+    private InMemoryCourseService courseService = new();
+    private string newTitle = string.Empty;
+    private string newDescription = string.Empty;
+    private CourseDto? editingCourse = null;
+
+    protected override async Task OnInitializedAsync()
+    {
+        courses = await courseService.GetCoursesAsync();
+    }
+
+    private async Task AddCourse()
+    {
+        if (!string.IsNullOrWhiteSpace(newTitle))
+        {
+            var course = new CourseDto { Title = newTitle, Description = newDescription };
+            courses.Add(course);
+
+            newTitle = string.Empty;
+            newDescription = string.Empty;
+            await InvokeAsync(StateHasChanged);
+        }
+    }
+
+    private void EditCourse(CourseDto course)
+    {
+        editingCourse = course;
+        newTitle = course.Title;
+        newDescription = course.Description;
+    }
+
+    private void UpdateCourse()
+    {
+        if (editingCourse != null)
+        {
+            editingCourse.Title = newTitle;
+            editingCourse.Description = newDescription;
+            editingCourse = null;
+            newTitle = string.Empty;
+            newDescription = string.Empty;
+        }
+    }
+
+    private void DeleteCourse(CourseDto course)
+    {
+        courses.Remove(course);
+    }
+
+    private void CancelEdit()
+    {
+        editingCourse = null;
+        newTitle = string.Empty;
+        newDescription = string.Empty;
+    }
+}
+
+<div class="mycourses-page d-flex flex-column align-items-center py-5" style="min-height:100vh; background: linear-gradient(to bottom right,#e3f2fd, #ffffff);">
+    <div class="container">
+        <h1 class="text-center mb-4">My Courses</h1>
+
+        <!-- Add / Edit Form -->
+        <div class="card p-4 mb-5 shadow-sm mx-auto" style="max-width:600px; background-color:rgba(255,255,255,0.95); color:black;">
+            <h5 class="card-title">@((editingCourse != null) ? "Edit Course" : "Add New Course")</h5>
+            <div class="mb-3">
+                <input class="form-control mb-2" placeholder="Course Title" @bind="newTitle" />
+                <textarea class="form-control" placeholder="Course Description" rows="3" @bind="newDescription"></textarea>
+            </div>
+            <div class="d-flex flex-wrap justify-content-between">
+                @if (editingCourse != null)
+                {
+                    <button class="btn btn-success mb-2" style="flex:1; min-width:120px;" @onclick="UpdateCourse">Update</button>
+                    <button class="btn btn-secondary mb-2" style="flex:1; min-width:120px;" @onclick="CancelEdit">Cancel</button>
+                }
+                else
+                {
+                    <button class="btn btn-primary mb-2" style="flex:1; min-width:120px;" @onclick="AddCourse">Add Course</button>
+                }
+            </div>
+        </div>
+
+        <!-- Course List -->
+        <div class="row g-4">
+            @foreach (var course in courses)
+            {
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100 shadow-sm" style="color:black; background-color:white;">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">@course.Title</h5>
+                            <p class="card-text">@course.Description</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-between flex-wrap">
+                            <button class="btn btn-sm btn-warning mb-2" style="flex:1; min-width:100px;" @onclick="() => EditCourse(course)">Edit</button>
+                            <button class="btn btn-sm btn-danger mb-2" style="flex:1; min-width:100px;" @onclick="() => DeleteCourse(course)">Delete</button>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<style>
+    .mycourses-page h1 {
+        color: #0d6efd;
+    }
+
+    .card {
+        transition: all 0.3s ease;
+        cursor: default;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+  
+
+    .card-body p {
+        font-size: 0.95rem;
+    }
+
+    }
+</style>

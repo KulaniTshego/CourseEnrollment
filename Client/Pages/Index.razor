@@ -1,0 +1,22 @@
+﻿@page "/"
+@using global::Client.Services
+@inject JwtAuthStateProvider AuthProv
+@inject NavigationManager Nav
+
+<div class="home-page d-flex flex-column justify-content-center align-items-center text-center min-vh-100">
+    <div class="home-content text-white px-3">
+        <h1 class="display-2 fw-bold mb-3">Welcome to the Course Enrollment System</h1>
+        <p class="lead mb-4 fs-4">Manage your courses efficiently and easily.</p>
+
+      
+    </div>
+</div>
+
+@code {
+    private bool isLoggedIn;
+
+    protected override async Task OnInitializedAsync()
+    {
+        isLoggedIn = await AuthProv.IsUserLoggedInAsync();
+    }
+}

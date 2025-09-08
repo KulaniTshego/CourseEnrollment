@@ -1,0 +1,76 @@
+﻿@inherits LayoutComponentBase
+@using global::Client.Services
+@inject JwtAuthStateProvider AuthProv
+@inject NavigationManager Nav
+
+<div class="d-flex flex-column min-vh-100 text-white">
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" href="/">Course Enrollment</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="courses">Available Courses</a>
+                        </li>
+
+                        @if (isLoggedIn)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" href="mycourses">My Courses</a>
+                            </li>
+                            <li class="nav-item">
+                                <button class="btn btn-outline-light ms-2" @onclick="Logout">Logout</button>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" href="register">Register</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="login">Login</a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main content -->
+    <main class="flex-grow-1">
+        @Body
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark bg-opacity-75 text-center text-white py-2">
+        &copy; @DateTime.Now.Year - Course Enrollment System
+    </footer>
+</div>
+
+@code {
+    private bool isLoggedIn;
+
+    protected override async Task OnInitializedAsync()
+    {
+        isLoggedIn = await AuthProv.IsUserLoggedInAsync();
+    }
+
+    private async Task Logout()
+    {
+        await AuthProv.MarkUserAsLoggedOut();
+        Nav.NavigateTo("/login");
+    }
+}

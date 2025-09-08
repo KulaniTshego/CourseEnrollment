@@ -1,0 +1,546 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Humbulani\\CourseEnrollment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\pages\\courses.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\pages\\courses.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\pages\\mycourses.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\pages\\mycourses.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\services\\inmemorycourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\services\\inmemorycourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\pages\\registerpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\pages\\registerpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35C74B-17B6-4B28-9AA4-F0B927426442}|Shared\\CourseEnrollment.Shared.csproj|c:\\users\\humbulani\\courseenrollment\\shared\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E35C74B-17B6-4B28-9AA4-F0B927426442}|Shared\\CourseEnrollment.Shared.csproj|solutionrelative:shared\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\pages\\loginpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\pages\\loginpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\services\\jwtauthstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\services\\jwtauthstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\wwwroot\\css\\site.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\wwwroot\\css\\site.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|c:\\users\\humbulani\\courseenrollment\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35C74B-17B6-4B28-9AA4-F0B927426442}|Shared\\CourseEnrollment.Shared.csproj|c:\\users\\humbulani\\courseenrollment\\shared\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E35C74B-17B6-4B28-9AA4-F0B927426442}|Shared\\CourseEnrollment.Shared.csproj|solutionrelative:shared\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35C74B-17B6-4B28-9AA4-F0B927426442}|Shared\\CourseEnrollment.Shared.csproj|c:\\users\\humbulani\\courseenrollment\\shared\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E35C74B-17B6-4B28-9AA4-F0B927426442}|Shared\\CourseEnrollment.Shared.csproj|solutionrelative:shared\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35C74B-17B6-4B28-9AA4-F0B927426442}|Shared\\CourseEnrollment.Shared.csproj|c:\\users\\humbulani\\courseenrollment\\shared\\enrollmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E35C74B-17B6-4B28-9AA4-F0B927426442}|Shared\\CourseEnrollment.Shared.csproj|solutionrelative:shared\\enrollmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35C74B-17B6-4B28-9AA4-F0B927426442}|Shared\\CourseEnrollment.Shared.csproj|c:\\users\\humbulani\\courseenrollment\\shared\\courseenrollment.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2E35C74B-17B6-4B28-9AA4-F0B927426442}|Shared\\CourseEnrollment.Shared.csproj|solutionrelative:shared\\courseenrollment.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|c:\\users\\humbulani\\courseenrollment\\server\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|solutionrelative:server\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|c:\\users\\humbulani\\courseenrollment\\server\\dtos\\enrollmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|solutionrelative:server\\dtos\\enrollmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|c:\\users\\humbulani\\courseenrollment\\server\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|solutionrelative:server\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|c:\\users\\humbulani\\courseenrollment\\server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|solutionrelative:server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|c:\\users\\humbulani\\courseenrollment\\server\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|solutionrelative:server\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|c:\\users\\humbulani\\courseenrollment\\server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|solutionrelative:server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|c:\\users\\humbulani\\courseenrollment\\server\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|solutionrelative:server\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|c:\\users\\humbulani\\courseenrollment\\server\\courseenrollment.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|solutionrelative:server\\courseenrollment.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|c:\\users\\humbulani\\courseenrollment\\server\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|solutionrelative:server\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|c:\\users\\humbulani\\courseenrollment\\server\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E5081-9240-4F64-8C42-25E6E0EF307E}|Server\\CourseEnrollment.Server.csproj|solutionrelative:server\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|c:\\users\\humbulani\\courseenrollment\\client\\courseenrollment.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B94E7EDF-DF57-4906-9C2F-490EF3312EE0}|Client\\CourseEnrollment.Client.csproj|solutionrelative:client\\courseenrollment.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Shared\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Client\\Shared\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Shared\\NavMenu.razor*",
+              "RelativeToolTip": "Client\\Shared\\NavMenu.razor*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T20:22:19.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InMemoryCourseService.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\services\\InMemoryCourseService.cs",
+              "RelativeDocumentMoniker": "Client\\services\\InMemoryCourseService.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\services\\InMemoryCourseService.cs",
+              "RelativeToolTip": "Client\\services\\InMemoryCourseService.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAEIAAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T13:01:39.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterPage.razor",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Pages\\RegisterPage.razor",
+              "RelativeDocumentMoniker": "Client\\Pages\\RegisterPage.razor",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Pages\\RegisterPage.razor",
+              "RelativeToolTip": "Client\\Pages\\RegisterPage.razor",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T07:32:21.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyCourses.razor",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Pages\\MyCourses.razor",
+              "RelativeDocumentMoniker": "Client\\Pages\\MyCourses.razor",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Pages\\MyCourses.razor",
+              "RelativeToolTip": "Client\\Pages\\MyCourses.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T07:28:38.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Courses.razor",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Pages\\Courses.razor",
+              "RelativeDocumentMoniker": "Client\\Pages\\Courses.razor",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Pages\\Courses.razor",
+              "RelativeToolTip": "Client\\Pages\\Courses.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T07:29:51.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "Client\\Pages\\Index.razor",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Pages\\Index.razor",
+              "RelativeToolTip": "Client\\Pages\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T08:20:46.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Shared\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Client\\Shared\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Shared\\MainLayout.razor",
+              "RelativeToolTip": "Client\\Shared\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T07:23:14.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Shared\\CourseDto.cs",
+              "RelativeDocumentMoniker": "Shared\\CourseDto.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Shared\\CourseDto.cs",
+              "RelativeToolTip": "Shared\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:08:31.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginPage.razor",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Pages\\LoginPage.razor",
+              "RelativeDocumentMoniker": "Client\\Pages\\LoginPage.razor",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Pages\\LoginPage.razor",
+              "RelativeToolTip": "Client\\Pages\\LoginPage.razor",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T07:30:43.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JwtAuthStateProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\services\\JwtAuthStateProvider.cs",
+              "RelativeDocumentMoniker": "Client\\services\\JwtAuthStateProvider.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\services\\JwtAuthStateProvider.cs",
+              "RelativeToolTip": "Client\\services\\JwtAuthStateProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:35:18.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "Client\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\wwwroot\\index.html",
+              "RelativeToolTip": "Client\\wwwroot\\index.html",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAcwKUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-09-07T08:20:30.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Site.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\wwwroot\\css\\Site.cs",
+              "RelativeDocumentMoniker": "Client\\wwwroot\\css\\Site.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\wwwroot\\css\\Site.cs",
+              "RelativeToolTip": "Client\\wwwroot\\css\\Site.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T09:59:07.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Program.cs",
+              "RelativeDocumentMoniker": "Client\\Program.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Program.cs",
+              "RelativeToolTip": "Client\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:37:53.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\Program.cs",
+              "RelativeDocumentMoniker": "Server\\Program.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\Program.cs",
+              "RelativeToolTip": "Server\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:48:56.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EnrollmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Shared\\EnrollmentDto.cs",
+              "RelativeDocumentMoniker": "Shared\\EnrollmentDto.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Shared\\EnrollmentDto.cs",
+              "RelativeToolTip": "Shared\\EnrollmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:25:09.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Shared\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Shared\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Shared\\LoginDto.cs",
+              "RelativeToolTip": "Shared\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:25:14.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Shared\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Shared\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Shared\\RegisterDto.cs",
+              "RelativeToolTip": "Shared\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:25:18.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CourseEnrollment.Shared.csproj",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Shared\\CourseEnrollment.Shared.csproj",
+              "RelativeDocumentMoniker": "Shared\\CourseEnrollment.Shared.csproj",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Shared\\CourseEnrollment.Shared.csproj",
+              "RelativeToolTip": "Shared\\CourseEnrollment.Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-07T13:50:10.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\DTOs\\CourseDto.cs",
+              "RelativeDocumentMoniker": "Server\\DTOs\\CourseDto.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\DTOs\\CourseDto.cs",
+              "RelativeToolTip": "Server\\DTOs\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:41:25.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EnrollmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\DTOs\\EnrollmentDto.cs",
+              "RelativeDocumentMoniker": "Server\\DTOs\\EnrollmentDto.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\DTOs\\EnrollmentDto.cs",
+              "RelativeToolTip": "Server\\DTOs\\EnrollmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:40:19.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\services\\ApiService.cs",
+              "RelativeDocumentMoniker": "Client\\services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\services\\ApiService.cs",
+              "RelativeToolTip": "Client\\services\\ApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:37:04.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Server\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Server\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:44:14.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\App.razor",
+              "RelativeDocumentMoniker": "Client\\App.razor",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\App.razor",
+              "RelativeToolTip": "Client\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T10:27:25.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\Models\\User.cs",
+              "RelativeToolTip": "Server\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:47:15.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\Models\\Enrollment.cs",
+              "RelativeToolTip": "Server\\Models\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:45:45.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "Client\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\Pages\\Counter.razor",
+              "RelativeToolTip": "Client\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T07:30:06.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\appsettings.json",
+              "RelativeDocumentMoniker": "Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\appsettings.json",
+              "RelativeToolTip": "Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-07T07:47:42.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\Models\\Course.cs",
+              "RelativeToolTip": "Server\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:46:32.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Server\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "Server\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:43:08.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Server\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "Server\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:42:23.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CourseEnrollment.Server.csproj",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\CourseEnrollment.Server.csproj",
+              "RelativeDocumentMoniker": "Server\\CourseEnrollment.Server.csproj",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Server\\CourseEnrollment.Server.csproj",
+              "RelativeToolTip": "Server\\CourseEnrollment.Server.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-07T07:39:06.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CourseEnrollment.Client.csproj",
+              "DocumentMoniker": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\CourseEnrollment.Client.csproj",
+              "RelativeDocumentMoniker": "Client\\CourseEnrollment.Client.csproj",
+              "ToolTip": "C:\\Users\\Humbulani\\CourseEnrollment\\Client\\CourseEnrollment.Client.csproj",
+              "RelativeToolTip": "Client\\CourseEnrollment.Client.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-07T07:34:00.382Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

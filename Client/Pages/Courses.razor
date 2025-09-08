@@ -1,0 +1,65 @@
+﻿@page "/courses"
+@using global::Client.Shared
+@inject NavigationManager Nav
+
+
+@code {
+    private List<CourseDto> courses = new();
+    private InMemoryCourseService courseService = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        // Populate the courses from in-memory service
+        courses = await courseService.GetCoursesAsync();
+    }
+
+    private void RedirectToLogin()
+    {
+        Nav.NavigateTo("/login");
+    }
+}
+
+<div class="available-courses-page py-5" style="min-height:100vh; background: linear-gradient(to bottom right,#e3f2fd, #ffffff);">
+    <div class="container">
+        <h1 class="text-center mb-5">Available Courses</h1>
+
+        <div class="row g-4">
+            @foreach (var course in courses)
+            {
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100 shadow-sm" style="color:black; background-color:white; cursor:pointer;" @onclick="RedirectToLogin">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">@course.Title</h5>
+                            <p class="card-text">@course.Description</p>
+                        </div>
+                        <div class="card-footer text-center">
+                            <small class="text-muted">Click to enroll →</small>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<style>
+    .available-courses-page h1 {
+        color: #0d6efd;
+    }
+
+    .card {
+        transition: all 0.3s ease;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+
+    .card-body p {
+        font-size: 0.95rem;
+    }
+
+    }
+</style>
